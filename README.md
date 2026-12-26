@@ -67,4 +67,4 @@ The simple synthetic model omits sensor bias, attitude, gravity compensation, re
 
 ## Learning context
 
-Developed as a guided MATLAB exercise with explanatory and debugging assistance. The completed script and measured experiments document practical learning, rather than a claim that this estimator or its mathematics was invented independently.
+Developed as a guided MATLAB exercise. The completed script and measured experiments document practical learning, rather than a claim that this estimator or its mathematics was invented independently.
